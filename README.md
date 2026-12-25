@@ -7935,11 +7935,12 @@
 
 433. ### What is function execution context?
 
-     Whenever a function is invoked, the JavaScript engine creates a different type of Execution Context known as a Function Execution Context (FEC) within the Global Execution Context (GEC) to evaluate and execute the code within that function.
+     Whenever a function is invoked, the JavaScript engine creates a different type of Execution Context known as a Function Execution Context (FEC).
+  It is created separately and pushed on top of the GEC to evaluate and execute the code within that function.
 
      **[⬆ Back to Top](#table-of-contents)**
 
-434. ### What is debouncing?
+435. ### What is debouncing?
 
      Debouncing is a programming pattern that allows delaying execution of some piece of code until a specified time to avoid unnecessary _CPU cycles, API calls and improve performance_. The debounce function make sure that your code is only triggered once per user input. The common usecases are Search box suggestions, text-field auto-saves, and eliminating double-button clicks.
 
@@ -7983,7 +7984,7 @@
 
      **[⬆ Back to Top](#table-of-contents)**
 
-435. ### What is throttling?
+436. ### What is throttling?
 
      Throttling is a technique used to limit the execution of an event handler function, even when this event triggers continuously due to user actions. The common use cases are browser resizing, window scrolling etc.
 
@@ -8007,7 +8008,7 @@
 
      **[⬆ Back to Top](#table-of-contents)**
 
-436. ### What is optional chaining?
+437. ### What is optional chaining?
 
      According to MDN official docs, the optional chaining operator (?.) permits reading the value of a property located deep within a chain of connected objects without having to expressly validate that each reference in the chain is valid.
 
@@ -8031,7 +8032,7 @@
 
      **[⬆ Back to Top](#table-of-contents)**
 
-437. ### What is an environment record?
+438. ### What is an environment record?
 
      According to ECMAScript specification 262 (9.1):
 
@@ -8043,7 +8044,7 @@
 
      **[⬆ Back to Top](#table-of-contents)**
 
-438. ### How to verify if a variable is an array?
+439. ### How to verify if a variable is an array?
 
      It is possible to check if a variable is an array instance using 3 different ways,
 
@@ -8082,7 +8083,7 @@
 
      **[⬆ Back to Top](#table-of-contents)**
 
-439. ### What is pass by value and pass by reference?
+440. ### What is pass by value and pass by reference?
 
      Pass-by-value creates a new space in memory and makes a copy of a value. Primitives such as string, number, boolean etc will actually create a new copy. Hence, updating one value doesn't impact the other value. i.e, The values are independent of each other.
 
@@ -8113,7 +8114,7 @@
 
      **[⬆ Back to Top](#table-of-contents)**
 
-440. ### What are the differences between primitives and non-primitives?
+441. ### What are the differences between primitives and non-primitives?
 
      JavaScript language has both primitives and non-primitives but there are few differences between them as below,
 
@@ -8127,7 +8128,7 @@
 
      **[⬆ Back to Top](#table-of-contents)**
 
-441. ### How do you create your own bind method using either call or apply method?
+442. ### How do you create your own bind method using either call or apply method?
 
      The custom bind function needs to be created on Function prototype inorder to use it as other builtin functions. This custom function should return a function similar to original bind method and the implementation of inner function needs to use apply method call.
 
@@ -8147,7 +8148,7 @@
 
      **[⬆ Back to Top](#table-of-contents)**
 
-442. ### What are the differences between pure and impure functions?
+443. ### What are the differences between pure and impure functions?
 
      Some of the major differences between pure and impure function are as below,
 
